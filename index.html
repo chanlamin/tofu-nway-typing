@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Tofu Nway Typing</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;700;900&family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <!-- Subtle background atmosphere shapes -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <div class="app">
+        <header class="topbar">
+            <!-- Cute Logo and Title Wrap -->
+            <div class="brand-wrap">
+                <div class="brand-container">
+                    <div class="logo-icon">🍲</div>
+                    <div class="brand-text">
+                        <h1 class="brand">Tofu Nway Typing</h1>
+                        <p class="tagline">Myanmar typing practice for everyone</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="controls">
+                <select id="mode">
+                    <option value="time">60s Sprint</option>
+                    <option value="time-30">30s Blitz</option>
+                    <option value="words">25 Words</option>
+                    <option value="mat">Classic Paragraph</option>
+                </select>
+                <button id="restart">Restart ↻</button>
+            </div>
+        </header>
+
+        <main class="panel">
+            <div class="top-stats">
+                <div class="pill">Time <span id="time">60</span>s</div>
+                <div class="pill">WPM <span id="wpm">0</span></div>
+                <div class="pill">Acc <span id="acc">100</span>%</div>
+                <div class="pill">Chars <span id="chars">0</span></div>
+                <div class="pill">High <span id="high">0</span></div>
+            </div>
+
+            <!-- Inline results banner (Replaces annoying browser alert popups) -->
+            <div id="finishBanner" class="finish-banner hidden"></div>
+
+            <div id="prompt" class="prompt" tabindex="0"></div>
+
+            <div class="input-area">
+                <input id="typed" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"
+                    placeholder="Type here using Unicode Myanmar..." autofocus />
+            </div>
+
+            <div class="actions">
+                <div class="note">Unicode Only • Cozy UI • Free Always</div>
+                <a href="#" id="donateBtn" class="donate">Buy Me a Coffee ☕</a>
+            </div>
+        </main>
+
+        <section class="cards">
+            <div class="card">
+                <h2>Open to all</h2>
+                <p>Anyone can access, learn from, and modify this project.</p>
+            </div>
+            <div class="card">
+                <h2>Made simple</h2>
+                <p>Clean Burmese typing with a clear layout and friendly colors.</p>
+            </div>
+            <div class="card">
+                <h2>Optional support</h2>
+                <p>Donations are welcome, but the app stays free for everyone.</p>
+            </div>
+        </section>
+
+        <footer class="footer">
+            Built with ❤️ for the Myanmar typing community
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
